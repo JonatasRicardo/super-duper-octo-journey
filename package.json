@@ -1,0 +1,24 @@
+{
+  "name": "super-duper-octo-journey",
+  "version": "1.0.0",
+  "description": "Code Challenge for Senior Fullstack Frontend Engineer (React + Node.js) Code Challenge Overview You will build a small React application with a backend API using Node.js and Express. The app will display a list of \"tasks\" fetched from the backend, allow adding new tasks, and mark tasks as completed. You will also write unit and integration tests for both frontend and backend parts.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JonatasRicardo/super-duper-octo-journey.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JonatasRicardo/super-duper-octo-journey/issues"
+  },
+  "homepage": "https://github.com/JonatasRicardo/super-duper-octo-journey#readme",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.1.0"
+  }
+}
